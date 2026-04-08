@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+
+@theme{
+    --color-primary : #2046DF;
+    --color-secondary : #DAE9FD;
+    --color-gold : #EFAF12;
+    --color-money : #00C957;
+    --color-rose : #FA323B;
+    --color-muted:        #6B7A99;  
+    --color-muted-light:  #A0AEC0;  
+    --color-muted-dark:   #3D4A66;  
+    --color-light :  	#f6f6f6;
+     --color-text:         #1A2035; 
+    --font-poppins : "Poppins", sans-serif;
+}
+
+@layer base {
+   html {
+    @apply scroll-smooth scroll-p-16;
+  }
+
+  body {
+    @apply overflow-x-hidden font-poppins text-black/80 text-base bg-white;
+  }
+
+  .container {
+    @apply max-w-7xl w-full mx-auto px-4;
+  }
+
+  h1    { @apply font-bold; font-size: clamp(1.75rem, 5vw, 3rem); }
+  h2    { @apply font-bold; font-size: clamp(1.5rem, 4vw, 2.5rem); }
+  h3    { @apply font-bold; font-size: clamp(1.25rem, 3vw, 2rem); }
+  h4    { @apply font-bold; font-size: clamp(1.1rem, 2.5vw, 1.75rem); }
+  h5    { @apply font-bold; font-size: clamp(1rem, 2vw, 1.5rem); }
+  h6    { @apply font-bold; font-size: clamp(0.9rem, 1.5vw, 1.25rem); }
+  p     { @apply leading-relaxed; font-size: clamp(0.875rem, 1.5vw, 1rem); }
+  small { @apply leading-relaxed; font-size: clamp(0.75rem, 1vw, 0.875rem); }
+}
+
+
+@utility btn {
+  @apply inline-block px-6 py-4 rounded-4xl font-medium w-fit text-center duration-300 cursor-pointer;
+}
+
+
+@utility btn--primary {
+  @apply bg-primary text-white hover:bg-secondary hover:text-black transition border border-primary/20 ;
+}
+
+@utility btn--light {
+    @apply bg-white text-primary hover:bg-white/30  border border-primary/20;
+}
+
+@utility btn--transparent {
+    @apply text-white hover:bg-secondary border border-white;
+}
